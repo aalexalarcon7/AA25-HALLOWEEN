@@ -1,0 +1,147 @@
+:root{
+  --bg:#0b0f14;
+  --card:#121826;
+  --accent:#ff6b00;
+  --accent-2:#c2410c;
+  --text:#e6e6e6;
+  --muted:#9aa3b2;
+  --ok:#22c55e;
+  --err:#ef4444;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, 'Helvetica Neue', Arial, 'Apple Color Emoji','Segoe UI Emoji';
+  background: radial-gradient(1200px 600px at 30% 20%, #111827, var(--bg));
+  color:var(--text);
+}
+
+.container{
+  max-width:1024px;
+  margin:0 auto;
+  padding:24px
+}
+
+.header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:16px 0;
+  margin-bottom:8px
+}
+
+h1{
+  font-size:28px;
+  margin:0;
+  letter-spacing:.5px
+}
+
+a{
+  color:var(--accent);
+  text-decoration:none
+}
+
+a:hover{
+  text-decoration:underline
+}
+
+.card{
+  background:linear-gradient(180deg, rgba(255,107,0,.08), transparent 40%), var(--card);
+  border:1px solid #1f2937;
+  border-radius:16px;
+  padding:16px;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fill,minmax(260px,1fr)); 
+  gap:16px
+}
+
+.disfraz img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:12px;
+  border:1px solid #1f2937
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  padding:10px 14px;
+  border-radius:12px;
+  border:1px solid #374151;
+  background:#111827;
+  color:var(--text);
+  cursor:pointer
+}
+
+.btn:hover{
+  background:#0b1220
+}
+
+.btn-primary{
+  background:linear-gradient(180deg, var(--accent), var(--accent-2));
+  border-color:#7c2d12;
+  color:black;
+  font-weight:700
+}
+
+.badge{
+  background:#0b1220;
+  border:1px solid #374151;
+  border-radius:999px;
+  padding:4px 10px;
+  color:var(--muted);
+  font-size:12px
+}
+
+.flash{
+  padding:12px 14px;
+  border-radius:12px;
+  margin:12px 0
+}
+
+.flash.ok{
+  background:rgba(34,197,94,.12);
+  border:1px solid rgba(34,197,94,.4)
+}
+
+.flash.err{
+  background:rgba(239,68,68,.12);
+  border:1px solid rgba(239,68,68,.4)
+}
+
+.nav a{
+  margin-left:12px
+}
+
+.footer{margin-top:24px;
+  color:var(--muted);
+  font-size:12px;
+  text-align:center
+}
+
+input, textarea{
+  width:100%;
+  padding:10px 12px;
+  border-radius:12px;
+  border:1px solid #374151;
+  background:#0b1220;
+  color:var(--text)
+}
+
+label{
+  display:block;
+  margin-top:12px;
+  margin-bottom:6px;
+  color:#cbd5e1
+}
+
+form{
+  display:block
+}
